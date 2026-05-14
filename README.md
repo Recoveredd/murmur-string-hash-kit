@@ -1,8 +1,24 @@
 # murmur-string-hash-kit
 
+[![License: MPL-2.0](https://img.shields.io/badge/license-MPL--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/Recoveredd/murmur-string-hash-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Recoveredd/murmur-string-hash-kit/actions/workflows/ci.yml)
+
 Small TypeScript helpers for deterministic MurmurHash3 x86_32 hashes of UTF-8 strings.
 
 It is intended for browser-safe bucketing, cache keys, feature rollout buckets, fixture IDs, and non-cryptographic fingerprints. It has no runtime dependency and does not use Node-only APIs.
+
+## Demo
+
+Try the browser preview: [packages.wasta-wocket.fr/murmur-string-hash-kit](https://packages.wasta-wocket.fr/murmur-string-hash-kit/).
+
+## Package quality
+
+- TypeScript types are generated from the source.
+- ESM-only package with no runtime dependencies.
+- Marked as side-effect free for bundlers.
+- CI runs `npm ci`, `typecheck`, `build`, and `test`.
+- Tested on Node.js 20 and 22 with GitHub Actions.
+- Browser-friendly implementation with no Node-only APIs.
 
 ```ts
 import { hashString, hashStrings } from "murmur-string-hash-kit";

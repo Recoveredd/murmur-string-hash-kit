@@ -2,10 +2,29 @@
   "name": "murmur-string-hash-kit",
   "version": "0.1.0",
   "description": "Small browser-friendly MurmurHash3 x86_32 helpers for UTF-8 strings.",
+  "keywords": [
+    "murmurhash",
+    "murmurhash3",
+    "hash",
+    "fingerprint",
+    "bucketing",
+    "feature-flags",
+    "typescript",
+    "browser",
+    "developer-tools"
+  ],
   "type": "module",
   "sideEffects": false,
   "license": "MPL-2.0",
   "author": "Recoveredd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Recoveredd/murmur-string-hash-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Recoveredd/murmur-string-hash-kit/issues"
+  },
+  "homepage": "https://github.com/Recoveredd/murmur-string-hash-kit#readme",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -19,6 +38,9 @@
     "CHANGELOG.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=20"
   },

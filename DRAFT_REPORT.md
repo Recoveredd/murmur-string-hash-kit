@@ -83,13 +83,7 @@ Passe robustesse: ajout de `maxBytes` optionnel pour borner les entrées non fia
 
 ## État du Git local du brouillon
 
-Tentative effectuée depuis le dossier du brouillon uniquement:
-
-```text
-git init && git branch -M main && git config user.name "Recoveredd" && git config user.email "recoveredd@users.noreply.github.com" && git add . && git commit -m "Create murmur-string-hash-kit draft"
-```
-
-Résultat: échec dès `git init` avec `.git: Operation not permitted`. Aucun contournement tenté et aucune commande Git lancée dans le workspace parent.
+Le dépôt Git local existe maintenant dans le dossier de la lib. L'ancien échec `.git: Operation not permitted` venait d'une première tentative de brouillon et n'est plus l'état réel.
 
 ## Validations du draft
 
@@ -99,3 +93,4 @@ Résultat: échec dès `git init` avec `.git: Operation not permitted`. Aucun co
 - `npm run build`: OK.
 - `npm pack --dry-run`: premier essai KO à cause du cache npm global non inscriptible; essai OK avec `npm_config_cache=/private/tmp/murmur-string-hash-kit-npm-cache`, 8.8 kB packed.
 - Smoke `dist`: OK, quick-brown-fox vector et `maxBytes` RangeError confirmés.
+- Promotion 2026-05-14: ajout README démo/qualité, keywords, repository metadata, `publishConfig`, CI GitHub, `CONTRIBUTING.md`, `SECURITY.md`.
